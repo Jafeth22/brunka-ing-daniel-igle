@@ -1,0 +1,15 @@
+{
+  "name": "brunka-prototipo",
+  "private": true,
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "start": "pnpm --filter @brunka/web start",
+    "test": "node --experimental-strip-types --test packages/*/test/*.test.ts",
+    "lint": "node scripts/check-boundaries.mjs",
+    "typecheck": "pnpm --filter @brunka/web typecheck",
+    "fotos": "node --experimental-strip-types scripts/descargar-medios.mjs"
+  },
+  "devDependencies": { "turbo": "^2.5.0" }
+}
